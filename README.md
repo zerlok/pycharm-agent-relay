@@ -14,9 +14,18 @@ carries **you → agent** — relayed into the specific session that made the ch
 
 ![Relay: hover a line, comment, batch, and submit as REVIEW.md](docs/images/demo.gif)
 
-> **Status: MVP implemented.** The full annotate → batch → export → deliver loop works (see
-> [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the design). Persistence across restarts, typed
-> terminal relay, and multi-session/worktree support remain deferred follow-ons.
+> [!WARNING]
+> **Unmaintained.** JetBrains Air now covers what Relay set out to do: it lists the agent's
+> sessions and takes line-anchored review comments straight into them, without a commit. For an
+> agent on a remote machine, [Hermod](https://github.com/zerlok/hermod) runs Air's Claude on the
+> sandbox (`hermod air acp`) and keeps the files synced. Use those instead. This repository is
+> archived; the [Marketplace release](https://plugins.jetbrains.com/plugin/32797-agent-session-relay)
+> keeps working as is, but gets no further fixes. See
+> [#11](https://github.com/zerlok/pycharm-agent-session-relay/issues/11).
+
+The MVP shipped: the full annotate → batch → export → deliver loop works (see
+[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the design). Typed terminal relay and
+multi-session/worktree support were never built.
 
 ## Install
 
